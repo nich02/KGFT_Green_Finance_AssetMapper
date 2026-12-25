@@ -1,7 +1,7 @@
-# KGFT_Green_Finance_AssetMapper ##3 An automated Kenya Green Finance Taxonomy-informed asset portfolio screening tool
+# KGFT_Green_Finance_AssetMapper An automated Kenya Green Finance Taxonomy-informed asset portfolio screening tool
 This project is an illustration of how lending institutions can map their portfolio according to the KGFT Taxonomy
 
-You might need to explore the [Implementation Technical Document]([https://example.com](https://github.com/nich02/KGFT_Green_Finance_AssetMapper/blob/main/KGFT_Technical_Documentation-fn.pdf)) for the architecture, data contract, screening method, operations, tests, and deployment
+You might need to explore the [Implementation Technical Document](https://github.com/nich02/KGFT_Green_Finance_AssetMapper/blob/main/KGFT_Technical_Documentation-fn.pdf) for the architecture, data contract, screening method, operations, tests, and deployment
 details.
 Check out the 
 ## Run the Flask dashboard
@@ -22,8 +22,7 @@ screening happens locally in your browser, and the selected dataset is not
 uploaded or saved by the site. The static dashboard exports an Excel workbook
 with `All assets`, `Green identified`, `Manual assessment`, and `Not green`
 sheets. The Flask server is not run by GitHub Pages.
-The expected Pages URL is
-https://nich02.github.io/KGFT_Green_Finance_AssetMapper/ after deployment succeeds.
+
 The browser demo accepts CSV files regardless of filename, provided the
 required column names are present. It detects comma, semicolon, tab, or pipe
 delimiters and handles a UTF-8 byte-order mark in the header.

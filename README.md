@@ -1,19 +1,15 @@
-# KGFT_Green_Finance_AssetMapper
-This project is an illustration of how to lending institutions can map their portfolio according the KGFT Taxonomy
+# KGFT_Green_Finance_AssetMapper ##3 An automated Kenya Green Finance Taxonomy-informed asset portfolio screening tool
+This project is an illustration of how lending institutions can map their portfolio according to the KGFT Taxonomy
 
-
-# Green Asset Mapping — KGFT-informed portfolio screening
-
-See [Technical_Documentation.pdf](Technical_Documentation.pdf) for the
-architecture, data contract, screening method, operations, tests, and deployment
+You might need to explore the [Implementation Technical Document]([https://example.com](https://github.com/nich02/KGFT_Green_Finance_AssetMapper/blob/main/KGFT_Technical_Documentation-fn.pdf)) for the architecture, data contract, screening method, operations, tests, and deployment
 details.
-
+Check out the 
 ## Run the Flask dashboard
 ```bash
 python -m pip install -r requirements.txt
 python app.py
 ```
-Open http://127.0.0.1:5000
+Use the data in the repo to test the working App [KGFT_Asset_Mapper](https://nich02.github.io/KGFT_Green_Finance_AssetMapper/).
 
 Run these commands from the `KGFT_AssetMapper` directory. The bundled
 demonstration portfolio is at `data/synthetic_kenya_loan_portfolio.csv`.
